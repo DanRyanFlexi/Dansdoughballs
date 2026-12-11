@@ -18,3 +18,6 @@ Change the `VERSION` value near the top of `sw.js` whenever cached files change.
 
 ## GitHub Pages
 Keep relative paths unchanged. The PWA is configured to run from either a custom domain or a GitHub project subpath.
+
+## Gluten-free merge
+Choose Wheat dough or Gluten-free dough on the Dough page. GF formulas are starting points for certified GF yeast pizza flour blends; follow product instructions and prevent cross-contact. All V3 screens and PWA assets are included.
