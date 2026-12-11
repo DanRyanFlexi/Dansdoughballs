@@ -1,4 +1,4 @@
-const VERSION = 'ddb-v3-vito-classic-7';
+const VERSION = 'ddb-v4-1-calibration-10';
 const APP_SHELL = [
   './', './index.html', './manifest.webmanifest', './dan-chef.png',
   './icons/icon-192.png', './icons/icon-512.png',

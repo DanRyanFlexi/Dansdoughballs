@@ -41,6 +41,10 @@
     {
       "name": "Journal",
       "url": "./?page=journal"
+    },
+    {
+      "name": "Dough Vision",
+      "url": "./?page=vision"
     }
   ]
 }
